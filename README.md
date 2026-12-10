@@ -13,7 +13,7 @@ Repositorio académico con ejercicios programados en Python. Cada subtema contie
 | `src/04_diferenciacion.py` | Diferencias hacia adelante, centrada y segunda derivada |
 | `src/05_high_accuracy.py` | Diferencias de alta precisión y fórmulas en fronteras |
 | `src/06_richardson.py` | Extrapolación de Richardson y refinamiento multinivel |
-| `docs/conclusiones.md` | Conclusiones por ejercicio y conclusión general |
+| `docs/problemas.md` | Desarrollo, procedimiento, código relacionado e interpretación de los 30 problemas (3 correctos y 2 casos de validación por subtema) |\n| `docs/conclusiones.md` | Conclusiones por ejercicio y conclusión general |
 | `docs/notas_de_verificacion.md` | Diferencias detectadas al verificar algunos resultados del documento base |
 
 ## Requisitos
